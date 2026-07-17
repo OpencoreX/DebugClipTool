@@ -1,0 +1,14 @@
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\bin\Release\net8.0\UploadTest.exe
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\bin\Release\net8.0\UploadTest.deps.json
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\bin\Release\net8.0\UploadTest.runtimeconfig.json
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\bin\Release\net8.0\UploadTest.dll
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\bin\Release\net8.0\UploadTest.pdb
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.AssemblyInfoInputs.cache
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.AssemblyInfo.cs
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.csproj.CoreCompileInputs.cache
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.dll
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\refint\UploadTest.dll
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.pdb
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\UploadTest.genruntimeconfig.cache
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0\ref\UploadTest.dll

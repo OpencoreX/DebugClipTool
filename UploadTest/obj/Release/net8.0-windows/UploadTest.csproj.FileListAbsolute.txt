@@ -1,0 +1,5 @@
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0-windows\UploadTest.csproj.AssemblyReference.cache
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0-windows\UploadTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0-windows\UploadTest.AssemblyInfoInputs.cache
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0-windows\UploadTest.AssemblyInfo.cs
+C:\Users\KALIUNAI_PC\Desktop\DebugClipTool\UploadTest\obj\Release\net8.0-windows\UploadTest.csproj.CoreCompileInputs.cache
