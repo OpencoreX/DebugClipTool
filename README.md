@@ -20,11 +20,11 @@ dotnet add package System.Drawing.Common
 
 ## tessdata setup
 
-Tesseract needs trained language data in a `tessdata` folder next to the executable.
+Tesseract needs `eng.traineddata` in a `tessdata` folder next to the executable.
 
-1. Run `scripts\setup-tessdata.bat` once (downloads `eng.traineddata` from GitHub).
-2. Or manually download [eng.traineddata](https://github.com/tesseract-ocr/tessdata/raw/main/eng.traineddata) into `DebugClipTool\tessdata\`.
-3. Build copies `tessdata\**` to output via `.csproj` `CopyToOutputDirectory`.
+**First run:** the app downloads `eng.traineddata` automatically if it is missing (no `setup-tessdata.bat` required).
+
+Manual fallback: run `scripts\setup-tessdata.bat` or copy [eng.traineddata](https://github.com/tesseract-ocr/tessdata/raw/main/eng.traineddata) into `DebugClipTool\tessdata\`.
 
 For Thai + English OCR, also add `tha.traineddata` and change language in `OcrService.cs` to `"eng+tha"`.
 
@@ -65,8 +65,10 @@ Output: `publish\public\`
 
 ## Usage
 
-1. `Win+Shift+S` — capture error screenshot to clipboard.
+1. **Capture Region** (or **Ctrl+Shift+D**) — tool hides, drag a box, screenshot goes to clipboard.
 2. **Grab Error Text** — OCR → copy text to clipboard → `Ctrl+V` in chat.
-3. **Get Image Link** — upload PNG → copy direct URL to clipboard.
+3. **Get Image Link** — upload JPEG → copy direct URL to clipboard.
 
-Window is 350×200, always on top, docked bottom-right of work area.
+Win+Shift+S still works; the tool window is excluded from system captures.
+
+Window is always on top, docked bottom-right of the work area.

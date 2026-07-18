@@ -7,16 +7,17 @@
                  mc:Ignorable="d"
                  Title="Debug Clip Tool"
                  Width="392"
-                 Height="430"
+                 Height="480"
                  MinWidth="392"
-                 MinHeight="430"
+                 MinHeight="480"
                  MaxWidth="392"
-                 MaxHeight="430"
+                 MaxHeight="480"
                  ResizeMode="NoResize"
                  WindowStartupLocation="Manual"
                  Topmost="True"
                  ExtendsContentIntoTitleBar="True"
-                 WindowBackdropType="Mica">
+                 WindowBackdropType="Mica"
+                 ShowInTaskbar="True">
     <ui:FluentWindow.Resources>
         <Style x:Key="HotkeyChipStyle" TargetType="Border">
             <Setter Property="Background" Value="{DynamicResource ControlFillColorSecondaryBrush}" />
@@ -74,7 +75,7 @@
                             <StackPanel Grid.Column="1">
                                 <WrapPanel Margin="0,0,0,3">
                                     <Border Style="{StaticResource HotkeyChipStyle}" Margin="0,0,3,3">
-                                        <TextBlock Text="Win" />
+                                        <TextBlock Text="Ctrl" />
                                     </Border>
                                     <TextBlock Text="+" VerticalAlignment="Center" Opacity="0.45" Margin="0,0,3,3" />
                                     <Border Style="{StaticResource HotkeyChipStyle}" Margin="0,0,3,3">
@@ -82,11 +83,26 @@
                                     </Border>
                                     <TextBlock Text="+" VerticalAlignment="Center" Opacity="0.45" Margin="0,0,3,3" />
                                     <Border Style="{StaticResource HotkeyChipStyle}" Margin="0,0,0,3">
-                                        <TextBlock Text="S" />
+                                        <TextBlock Text="D" />
                                     </Border>
                                 </WrapPanel>
                                 <TextBlock Style="{StaticResource HintTextStyle}"
-                                           Text="Capture screenshot to clipboard" />
+                                           Text="Built-in region capture — tool hides while you drag" />
+                            </StackPanel>
+                        </Grid>
+
+                        <Grid Margin="0,0,0,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="28" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <ui:SymbolIcon Symbol="Screenshot24"
+                                           FontSize="15"
+                                           VerticalAlignment="Top"
+                                           Margin="0,2,0,0" />
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Style="{StaticResource HintTextStyle}"
+                                           Text="Win+Shift+S still works — use Capture Region to hide this tool" />
                             </StackPanel>
                         </Grid>
 
@@ -140,11 +156,23 @@
                 <!-- Actions -->
                 <ui:Card Padding="10">
                     <StackPanel>
-                        <ui:Button x:Name="GrabErrorButton"
+                        <ui:Button x:Name="CaptureButton"
                                    Margin="0,0,0,4"
                                    HorizontalAlignment="Stretch"
                                    Padding="10,8"
                                    Appearance="Primary"
+                                   Content="Capture Region"
+                                   Icon="{ui:SymbolIcon Screenshot24}"
+                                   Click="CaptureButton_Click" />
+                        <TextBlock Style="{StaticResource HintTextStyle}"
+                                   Text="Drag a box → image on clipboard (Esc cancels)"
+                                   Margin="2,0,0,8" />
+
+                        <ui:Button x:Name="GrabErrorButton"
+                                   Margin="0,0,0,4"
+                                   HorizontalAlignment="Stretch"
+                                   Padding="10,8"
+                                   Appearance="Secondary"
                                    Content="Grab Error Text"
                                    Icon="{ui:SymbolIcon TextT24}"
                                    Click="GrabErrorButton_Click" />

@@ -49,6 +49,10 @@ internal static class AppSettingsLoader
         return settings;
     }
 
+    public static string TessDataDirectory => Path.Combine(AppContext.BaseDirectory, "tessdata");
+
+    public static string EnglishTrainedDataPath => Path.Combine(TessDataDirectory, "eng.traineddata");
+
     public static bool HasValidImgBbKey(AppSettings settings)
     {
         return !string.IsNullOrWhiteSpace(settings.ImgBbApiKey)

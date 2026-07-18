@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DebugClipTool")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+863f379aa2f7ba09b401ceb8044e8685db99937a")]
 [assembly: System.Reflection.AssemblyProductAttribute("DebugClipTool")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DebugClipTool")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

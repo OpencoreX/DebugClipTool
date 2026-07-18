@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Wit+6QZsiiA=",
+  "dgSpecHash": "zcoh+D+q7IQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\KALIUNAI_PC\\Desktop\\DebugClipTool\\DebugClipTool\\DebugClipTool.csproj",
+  "projectFilePath": "E:\\Promt-AI\\DebugClipTool\\DebugClipTool\\DebugClipTool.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\KALIUNAI_PC\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.10\\microsoft.win32.systemevents.10.0.10.nupkg.sha512",
     "C:\\Users\\KALIUNAI_PC\\.nuget\\packages\\system.drawing.common\\10.0.10\\system.drawing.common.10.0.10.nupkg.sha512",
