@@ -65,9 +65,9 @@ Output: `publish\public\`
 
 ## Usage
 
-1. **Capture Region** (or **Ctrl+Shift+D**) — tool hides, drag a box, screenshot goes to clipboard.
-2. **Grab Error Text** — OCR → copy text to clipboard → `Ctrl+V` in chat.
-3. **Get Image Link** — upload JPEG → copy direct URL to clipboard.
+1. **Capture Region** (or **Ctrl+Shift+D**) — tool hides, drag a box, upload from memory, direct URL goes to clipboard.
+2. **Grab Error Text** — OCR clipboard image → copy text to clipboard → `Ctrl+V` in chat.
+3. **Get Image Link** — upload image already on clipboard → copy direct URL to clipboard.
 
 Win+Shift+S still works; the tool window is excluded from system captures.
 

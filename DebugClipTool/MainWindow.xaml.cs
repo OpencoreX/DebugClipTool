@@ -108,19 +108,24 @@ public partial class MainWindow : FluentWindow
         try
         {
             SetBusy(true, "Drag to select region (Esc = cancel)...");
-            var captured = await ScreenCaptureService.CaptureRegionToClipboardAsync(this);
-            if (captured)
-            {
-                SetStatus("Screenshot copied — Grab Error Text or Get Image Link.", "CheckmarkCircle24");
-            }
-            else
+            var image = await ScreenCaptureService.CaptureRegionAsync(this);
+            if (image is null)
             {
                 SetReadyStatus();
+                return;
             }
+
+            SetStatus($"Uploading ({_uploadService.ProviderName})...");
+
+            var imageBytes = ClipboardImageHelper.ToUploadBytes(image);
+            var url = await _uploadService.UploadImageAsync(imageBytes);
+
+            await SetClipboardTextAsync(url);
+            SetStatus("Link Copied!", "CheckmarkCircle24");
         }
         catch (Exception ex)
         {
-            SetStatus($"Capture error: {ex.Message}");
+            SetStatus($"Capture/upload error: {UploadHttp.FormatException(ex)}");
         }
         finally
         {

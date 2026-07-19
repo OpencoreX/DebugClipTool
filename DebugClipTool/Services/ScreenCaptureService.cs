@@ -4,6 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using DrawingBitmap = System.Drawing.Bitmap;
 using DrawingSize = System.Drawing.Size;
@@ -13,7 +14,7 @@ namespace DebugClipTool.Services;
 
 internal static class ScreenCaptureService
 {
-    public static async Task<bool> CaptureRegionToClipboardAsync(Window owner)
+    public static async Task<BitmapSource?> CaptureRegionAsync(Window owner)
     {
         owner.Hide();
         await Task.Delay(100);
@@ -23,13 +24,11 @@ internal static class ScreenCaptureService
             var rect = await CaptureOverlayWindow.PickRegionAsync();
             if (rect is null)
             {
-                return false;
+                return null;
             }
 
             using var bitmap = CaptureScreen(rect.Value);
-            var source = ClipboardImageHelper.FromBitmap(bitmap);
-            ClipboardImageHelper.SetImage(source);
-            return true;
+            return ClipboardImageHelper.FromBitmap(bitmap);
         }
         finally
         {
@@ -41,6 +40,18 @@ internal static class ScreenCaptureService
                 owner.Activate();
             });
         }
+    }
+
+    public static async Task<bool> CaptureRegionToClipboardAsync(Window owner)
+    {
+        var source = await CaptureRegionAsync(owner);
+        if (source is null)
+        {
+            return false;
+        }
+
+        ClipboardImageHelper.SetImage(source);
+        return true;
     }
 
     private static DrawingBitmap CaptureScreen(Int32Rect rect)

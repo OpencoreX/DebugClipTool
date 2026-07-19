@@ -87,7 +87,7 @@
                                     </Border>
                                 </WrapPanel>
                                 <TextBlock Style="{StaticResource HintTextStyle}"
-                                           Text="Built-in region capture — tool hides while you drag" />
+                                           Text="Capture region → upload → copy link" />
                             </StackPanel>
                         </Grid>
 
@@ -165,7 +165,7 @@
                                    Icon="{ui:SymbolIcon Screenshot24}"
                                    Click="CaptureButton_Click" />
                         <TextBlock Style="{StaticResource HintTextStyle}"
-                                   Text="Drag a box → image on clipboard (Esc cancels)"
+                                   Text="Drag a box → upload → link on clipboard (Esc cancels)"
                                    Margin="2,0,0,8" />
 
                         <ui:Button x:Name="GrabErrorButton"
@@ -189,7 +189,7 @@
                                    Icon="{ui:SymbolIcon Image24}"
                                    Click="GetImageLinkButton_Click" />
                         <TextBlock Style="{StaticResource HintTextStyle}"
-                                   Text="Upload screenshot → copy URL"
+                                   Text="Upload image already on clipboard → copy URL"
                                    Margin="2,0,0,0" />
                     </StackPanel>
                 </ui:Card>
